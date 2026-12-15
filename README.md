@@ -17,7 +17,7 @@ Docente: Vitor Hugo · Alunos: Antônia, Eduarda, Hyziel e Priscila
 
 | Versão | Para quem | Link |
 |---|---|---|
-| Versão da banca | Apresentação e avaliação. Tem as 4 abas, incluindo "Por Dentro da IA". | https://trilha-tche-banca.streamlit.app |
+| Versão da banca | Apresentação e avaliação. Tem as 4 abas, incluindo "Por Dentro da IA". | https://trilha-tche-avaliacao.streamlit.app |
 | Versão do aluno | Estudantes da EJA. Só o essencial, letras grandes e áudio. | https://trilha-tche.streamlit.app |
 
 Os dois links saem do mesmo repositório. O passo a passo de publicação está no [DEPLOY.md](DEPLOY.md), e o guia da versão do aluno está no [README_ALUNO.md](README_ALUNO.md).

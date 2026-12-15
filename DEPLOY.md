@@ -4,7 +4,7 @@ Este guia coloca **as duas versões** no ar, de graça, pelo GitHub e pelo Strea
 
 | Versão | Arquivo principal | Endereço sugerido |
 |---|---|---|
-| Banca | `app.py` | `trilha-tche-banca.streamlit.app` |
+| Banca | `app.py` | `trilha-tche-avaliacao.streamlit.app` |
 | Aluno | `app_aluno.py` | `trilha-tche.streamlit.app` |
 
 As duas saem do **mesmo repositório**. Você só cria dois apps no Streamlit apontando para arquivos diferentes.
@@ -82,7 +82,7 @@ A pasta `.streamlit` guarda as cores e as fontes. Como o nome começa com ponto,
 Repita o Passo 3, inclusive o item 6 (tornar público), com duas mudanças:
 
 - **Main file path:** `app.py`
-- **App URL:** `trilha-tche-banca`
+- **App URL:** `trilha-tche-avaliacao`
 
 Use a mesma chave nos Secrets. Se escolher endereços diferentes dos sugeridos, atualize a tabela "Acesse online" no `README.md` e o link do `README_ALUNO.md`.
 
