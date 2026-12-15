@@ -31,6 +31,8 @@ Se as duas abrirem sem erro, está pronto.
 
 ## Passo 2. Enviar o projeto para o GitHub
 
+O código já está em https://github.com/hroann/trilha-tche (repositório privado). Se for usar esse, pule para o Passo 3. Os itens abaixo servem para publicar em outra conta.
+
 **2A. Pelo terminal**
 
 1. Em https://github.com/new, crie um repositório chamado `trilha-tche`, marque **Public** e **não** marque "Add a README".
@@ -58,7 +60,7 @@ A pasta `.streamlit` guarda as cores e as fontes. Como o nome começa com ponto,
 
 ## Passo 3. Publicar a versão do aluno
 
-1. Entre em https://share.streamlit.io com a sua conta do GitHub.
+1. Entre em https://share.streamlit.io com a sua conta do GitHub. Quando ele pedir, autorize o acesso a repositórios privados.
 2. Clique em **Create app** e depois em **Yup, I have an app**.
 3. Preencha:
    - **Repository:** `SEU-USUARIO/trilha-tche`
@@ -73,10 +75,11 @@ A pasta `.streamlit` guarda as cores e as fontes. Como o nome começa com ponto,
      GEMINI_API_KEY = "cole_sua_chave_aqui"
      ```
 5. Clique em **Deploy**. A primeira vez leva alguns minutos.
+6. Com o app aberto, clique em **Share** (canto superior direito) e ligue **Make this app public**. Isso é obrigatório: um app que vem de repositório privado nasce privado, e o plano gratuito só aceita um app privado por vez. Sem esse passo, a versão da banca não pode ser criada e ninguém de fora consegue abrir o link.
 
 ## Passo 4. Publicar a versão da banca
 
-Repita o Passo 3 com duas mudanças:
+Repita o Passo 3, inclusive o item 6 (tornar público), com duas mudanças:
 
 - **Main file path:** `app.py`
 - **App URL:** `trilha-tche-banca`
@@ -105,6 +108,8 @@ Para trocar a chave: no painel do Streamlit Cloud, abra o app, depois **Settings
 
 | O que aparece | O que fazer |
 |---|---|
+| "You are only allowed one private app" | Torne público o primeiro app (Share, Make this app public) e tente de novo. |
+| Quem abre o link vê "You do not have access" | O app ainda está privado. Abra o app, clique em Share e ligue Make this app public. |
 | `ModuleNotFoundError` | Confira se o `requirements.txt` está na raiz do repositório, junto com o `app.py`. |
 | O app abre branco, sem o verde | Faltou a pasta `.streamlit`. Envie o arquivo `.streamlit/config.toml`. |
 | "A leitura de fotos não está disponível" ou "Modo offline" | A chave não foi configurada. Revise os Secrets: o nome deve ser exatamente `GEMINI_API_KEY`, com a chave entre aspas. |
