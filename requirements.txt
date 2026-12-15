@@ -1,0 +1,12 @@
+# Trilha Tchê - dependências (Python 3.11 ou mais novo recomendado)
+streamlit>=1.50
+# Versão fixa para reproduzir exatamente as métricas da apresentação
+scikit-learn==1.9.1; python_version >= "3.11"
+scikit-learn>=1.3; python_version < "3.11"
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3
+google-genai>=1.0
+Pillow>=10.0
+gTTS>=2.5
+python-dotenv>=1.0

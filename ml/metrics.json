@@ -1,0 +1,189 @@
+{
+  "gerado_em": "2026-12-08T18:43:21",
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "complexidade": {
+    "accuracy": 0.8053,
+    "f1_macro": 0.8024,
+    "cv_accuracy_media": 0.8667,
+    "cv_accuracy_desvio": 0.0157,
+    "classification_report": {
+      "simples": {
+        "precision": 0.8205128205128205,
+        "recall": 0.8421052631578947,
+        "f1-score": 0.8311688311688312,
+        "support": 38.0
+      },
+      "atencao": {
+        "precision": 0.7352941176470589,
+        "recall": 0.6756756756756757,
+        "f1-score": 0.704225352112676,
+        "support": 37.0
+      },
+      "complexo": {
+        "precision": 0.85,
+        "recall": 0.8947368421052632,
+        "f1-score": 0.8717948717948718,
+        "support": 38.0
+      },
+      "accuracy": 0.8053097345132744,
+      "macro avg": {
+        "precision": 0.801935646053293,
+        "recall": 0.8041725936462778,
+        "f1-score": 0.8023963516921263,
+        "support": 113.0
+      },
+      "weighted avg": {
+        "precision": 0.8025253940922863,
+        "recall": 0.8053097345132744,
+        "f1-score": 0.8032651215999093,
+        "support": 113.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "simples",
+        "atencao",
+        "complexo"
+      ],
+      "matriz": [
+        [
+          32,
+          6,
+          0
+        ],
+        [
+          6,
+          25,
+          6
+        ],
+        [
+          1,
+          3,
+          34
+        ]
+      ]
+    },
+    "feature_importances": {
+      "comp_medio_palavra": 0.2619,
+      "comp_medio_sentenca": 0.2139,
+      "prop_palavras_complexas": 0.1786,
+      "n_jargoes": 0.1753,
+      "n_valores_numericos": 0.1089,
+      "n_palavras": 0.0614
+    },
+    "n_treino": 337,
+    "n_teste": 113,
+    "medias_por_classe": {
+      "simples": {
+        "n_palavras": 20.28,
+        "comp_medio_palavra": 3.761,
+        "comp_medio_sentenca": 6.667,
+        "prop_palavras_complexas": 0.122,
+        "n_valores_numericos": 0.613,
+        "n_jargoes": 0.267
+      },
+      "atencao": {
+        "n_palavras": 27.28,
+        "comp_medio_palavra": 4.177,
+        "comp_medio_sentenca": 10.564,
+        "prop_palavras_complexas": 0.2,
+        "n_valores_numericos": 2.96,
+        "n_jargoes": 1.627
+      },
+      "complexo": {
+        "n_palavras": 36.693,
+        "comp_medio_palavra": 5.549,
+        "comp_medio_sentenca": 13.917,
+        "prop_palavras_complexas": 0.396,
+        "n_valores_numericos": 1.96,
+        "n_jargoes": 7.36
+      }
+    },
+    "n_amostras": 450,
+    "distribuicao_classes": {
+      "complexo": 150,
+      "simples": 150,
+      "atencao": 150
+    },
+    "algoritmo": "RandomForestClassifier(n_estimators=200, max_depth=8)"
+  },
+  "adaptativo": {
+    "accuracy": 0.8446,
+    "f1_macro": 0.8444,
+    "cv_accuracy_media": 0.8794,
+    "cv_accuracy_desvio": 0.0114,
+    "classification_report": {
+      "reforco_basico": {
+        "precision": 0.8055555555555556,
+        "recall": 0.8923076923076924,
+        "f1-score": 0.8467153284671532,
+        "support": 65.0
+      },
+      "manter_nivel": {
+        "precision": 0.8571428571428571,
+        "recall": 0.84375,
+        "f1-score": 0.8503937007874016,
+        "support": 64.0
+      },
+      "avancar_nivel": {
+        "precision": 0.8793103448275862,
+        "recall": 0.796875,
+        "f1-score": 0.8360655737704918,
+        "support": 64.0
+      },
+      "accuracy": 0.844559585492228,
+      "macro avg": {
+        "precision": 0.8473362525086663,
+        "recall": 0.8443108974358974,
+        "f1-score": 0.8443915343416822,
+        "support": 193.0
+      },
+      "weighted avg": {
+        "precision": 0.8471197722135725,
+        "recall": 0.844559585492228,
+        "f1-score": 0.844403574725752,
+        "support": 193.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "reforco_basico",
+        "manter_nivel",
+        "avancar_nivel"
+      ],
+      "matriz": [
+        [
+          58,
+          3,
+          4
+        ],
+        [
+          7,
+          54,
+          3
+        ],
+        [
+          7,
+          6,
+          51
+        ]
+      ]
+    },
+    "feature_importances": {
+      "taxa_acerto": 0.6176,
+      "tempo_medio_resposta_seg": 0.2908,
+      "sequencia_acertos": 0.0691,
+      "nivel_atual": 0.0226
+    },
+    "n_treino": 578,
+    "n_teste": 193,
+    "n_amostras": 771,
+    "distribuicao_classes": {
+      "avancar_nivel": 257,
+      "manter_nivel": 257,
+      "reforco_basico": 257
+    },
+    "algoritmo": "GradientBoostingClassifier(n_estimators=150, max_depth=3)"
+  }
+}

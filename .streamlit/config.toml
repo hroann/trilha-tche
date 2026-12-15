@@ -1,0 +1,26 @@
+# Tema do Trilha Tchê: quadro-negro verde e cartões pastel, como na apresentação.
+# Vale para as duas versões (app.py e app_aluno.py).
+
+[theme]
+base = "dark"
+primaryColor = "#F5E6A8"
+backgroundColor = "#1F432D"
+secondaryBackgroundColor = "#2E503C"
+textColor = "#FFFFFF"
+linkColor = "#F5E6A8"
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap, sans-serif"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap, sans-serif"
+baseFontSize = 18
+baseRadius = "0.75rem"
+chartCategoricalColors = ["#F5E6A8", "#BFD9EA", "#F4C7C3", "#C8E6C9"]
+
+[theme.sidebar]
+backgroundColor = "#173524"
+secondaryBackgroundColor = "#2E503C"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
